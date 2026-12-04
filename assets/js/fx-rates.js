@@ -2,7 +2,7 @@
  * Do not edit by hand — the daily "Update FX rates" workflow overwrites it.
  * Static snapshot: nothing is fetched at runtime, so the app runs offline. */
 window.FX = {
-  asOf: "2026-12-03",
+  asOf: "2026-12-07",
   source: "National Bank of Ukraine official rates (bank.gov.ua)",
-  uahPer: { UAH: 1, USD: 45.2138, EUR: 49.1148 },
+  uahPer: { UAH: 1, USD: 45.1116, EUR: 48.7376 },
 };
