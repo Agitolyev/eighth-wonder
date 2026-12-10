@@ -4,12 +4,12 @@
  * SUGGESTED devaluation assumption, not a forecast. Static snapshot:
  * nothing is fetched at runtime, so the app runs offline. */
 window.DEVAL = {
-  suggestedPct: 7.18,
+  suggestedPct: 7.19,
   suggestedWindowYears: 3,
-  windows: { "1": 7.04, "3": 7.18, "5": 10.75 },
-  rateNow: 45.153,
-  rateThen: 36.6722,
-  thenDate: "2023-12-10",
-  asOf: "2026-12-10",
+  windows: { "1": 7.03, "3": 7.19, "5": 10.8 },
+  rateNow: 45.2543,
+  rateThen: 36.7424,
+  thenDate: "2023-12-11",
+  asOf: "2026-12-11",
   source: "National Bank of Ukraine official rates (bank.gov.ua)",
 };
