@@ -6,10 +6,10 @@
 window.DEVAL = {
   suggestedPct: 7.01,
   suggestedWindowYears: 3,
-  windows: { "1": 7.29, "3": 7.01, "5": 10.76 },
-  rateNow: 45.3259,
+  windows: { "1": 7.45, "3": 7.01, "5": 10.76 },
+  rateNow: 45.3275,
   rateThen: 36.9913,
-  thenDate: "2023-12-16",
-  asOf: "2026-12-16",
+  thenDate: "2023-12-17",
+  asOf: "2026-12-17",
   source: "National Bank of Ukraine official rates (bank.gov.ua)",
 };
